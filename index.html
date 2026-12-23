@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Happy Birthday Awid</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caveat:wght@600&family=Gaegu:wght@400;700&display=swap">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <section class="aktif">
+    <h1>Ada kado buat <span class="nama">Kamu</span>!</h1>
+    <button id="kado" aria-label="Buka kado">🎁</button>
+    <p>Ketuk kadonya. Nyalakan suara ya 🔊</p>
+  </section>
+
+  <section>
+    <div class="besar">🥳</div>
+    <h1>Selamat ulang tahun, <span class="nama">Kamu</span>!</h1>
+    <p id="ucapan"></p>
+    <button class="lanjut">Main game dulu</button>
+  </section>
+
+  <section>
+    <h1>Kasih makan si kucing 🐱</h1>
+    <p>Geser kucingnya, tangkap 10 kue. Awas kaus kaki bau 🧦</p>
+    <p><b id="skor">Kue: 0 / 10</b></p>
+    <div id="arena"><span id="kucing">🐱</span></div>
+    <button id="mulai">Mulai</button>
+    <button class="lanjut" id="habisGame" hidden>Kucingnya kenyang, lanjut!</button>
+  </section>
+
+  <section>
+    <h1>Make a wish ✨</h1>
+    <input id="harapan" placeholder="Tulis harapanmu..." aria-label="Harapanmu">
+    <p>Lalu ketuk setiap api untuk meniup lilin.</p>
+    <div><div id="lilin"></div><div id="kue">🎂</div></div>
+    <div id="terkirim"></div>
+    <button class="lanjut" id="habisWish" disabled>Satu lagi...</button>
+  </section>
+
+  <section>
+    <div class="besar">💌</div>
+    <h1>Untuk <span class="nama">Kamu</span></h1>
+    <p id="surat"></p>
+    <p><b id="dari"></b></p>
+    <button class="lanjut">Lihat kenangan kita</button>
+  </section>
+
+  <section id="scrapbook">
+    <h1>our memories ♡</h1>
+    <div id="tumpuk"></div>
+    <p id="nomor"></p>
+    <button id="ulang">Ulangi dari awal</button>
+  </section>
+
+  <button id="musik" hidden>🔊 Musik: nyala</button>
+</main>
+<script src="script.js"></script>
+</body>
+</html>

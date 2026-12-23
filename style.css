@@ -1,0 +1,75 @@
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:ui-rounded,"Segoe UI",system-ui,sans-serif;color:#5a1e3c;min-height:100vh;display:flex;justify-content:center;align-items:center;padding:16px;background:linear-gradient(-45deg,#ffc8dd,#e2d4ff,#cde7ff,#ffe5cc);background-size:400% 400%;animation:langit 14s ease infinite}
+body::before{content:"";position:fixed;inset:0;pointer-events:none;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220' font-size='24'%3E%3Ctext x='20' y='40' fill='%23ff7aa8'%3E%E2%99%A5%3C/text%3E%3Ctext x='140' y='80' fill='%23ffffff' font-size='32'%3E%E2%9C%A6%3C/text%3E%3Ctext x='70' y='140' fill='%23b593ff'%3E%E2%9C%BF%3C/text%3E%3Ctext x='180' y='190' fill='%23ff9ec0' font-size='16'%3E%E2%99%A5%3C/text%3E%3Ctext x='20' y='200' fill='%23ffffff' font-size='16'%3E%E2%9C%A6%3C/text%3E%3C/svg%3E");animation:melayang 18s linear infinite}
+main{position:relative;z-index:1;width:100%;max-width:420px;border-radius:28px;padding:28px 22px;min-height:min(680px,94vh);display:flex;flex-direction:column;text-align:center;background:linear-gradient(160deg,#fff0f6ee,#f6f0ffee,#eef8ffee);border:3px solid #fff;box-shadow:0 0 40px #ffffffaa,0 16px 40px #a0508033}
+@keyframes langit{0%,100%{background-position:0% 50%}50%{background-position:100% 50%}}
+@keyframes melayang{to{background-position:0 -220px}}
+section{display:none;flex:1;flex-direction:column;align-items:center;justify-content:center;gap:16px;animation:masuk .5s}
+section.aktif{display:flex}
+@keyframes masuk{from{opacity:0;transform:translateY(16px)}}
+h1{font-size:28px}
+p{line-height:1.6}
+button{font:inherit;font-weight:700;border:0;border-radius:99px;padding:12px 26px;background:#e8457c;color:#fff;cursor:pointer}
+button:disabled{opacity:.4}
+.besar{font-size:84px;line-height:1.1}
+#ucapan{white-space:pre-line;font-size:15px}
+
+#kado{background:none;font-size:110px;padding:0;animation:goyang 1.2s infinite}
+@keyframes goyang{25%{transform:rotate(-8deg)}75%{transform:rotate(8deg)}}
+
+#arena{position:relative;width:100%;height:340px;background:#e4f4ff;border-radius:20px;overflow:hidden;touch-action:none}
+#arena span{position:absolute;font-size:36px;line-height:1;user-select:none}
+#arena #kucing{bottom:6px;left:45%;font-size:52px}
+
+#kue{font-size:110px;line-height:1}
+#lilin{display:flex;gap:14px;position:relative;z-index:1;justify-content:center}
+#lilin button{background:none;padding:0;font-size:36px}
+#harapan{width:100%;font:inherit;padding:12px;border-radius:14px;border:2px solid #f4a6c1;color:inherit;background:#fff}
+#lampion{font-size:56px;animation:terbang 4s forwards}
+@keyframes terbang{to{transform:translateY(-220px);opacity:0}}
+
+#scrapbook{background:#f6efe4 radial-gradient(#d9c9b2 1px,transparent 1px) 0 0/16px 16px;border-radius:20px;padding:20px 10px;overflow:hidden}
+#scrapbook h1,#nomor,.polaroid figcaption{font-family:'Caveat',cursive;color:#6b4f3f}
+#scrapbook h1{font-size:40px}
+#nomor{font-size:24px}
+#tumpuk{position:relative;width:250px;height:330px;cursor:pointer}
+.polaroid{position:absolute;inset:0;background:#fffdf8;padding:14px 14px 8px;border:1px solid #eadfce;transform:rotate(var(--miring));transition:transform .45s,opacity .45s}
+.polaroid:nth-last-child(-n+3){box-shadow:0 6px 16px #5a3c2826}
+.polaroid::before{content:"";position:absolute;top:-10px;left:50%;width:90px;height:24px;margin-left:-45px;background:#e8b4bccc;transform:rotate(-4deg)}
+.polaroid img{width:100%;height:260px;object-fit:cover;display:block}
+.polaroid figcaption{font-size:26px;padding-top:6px}
+.polaroid.terbang{transform:translateX(130%) rotate(25deg);opacity:0}
+#scrapbook button{background:#a9746e}
+
+#musik{align-self:center;background:#ffd0df;color:#5a1e3c;margin-top:12px}
+#surat{white-space:pre-line;text-align:left;font-size:14px;max-height:420px;overflow-y:auto;background:#fffdf8;padding:16px;border-radius:14px}
+/* ===== Hiasan dalam kartu ===== */
+main{padding-top:60px;padding-bottom:40px;background:
+url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='52'%3E%3Cpath d='M0 6Q60 20 120 6' fill='none' stroke='%23b98aa0' stroke-width='2'/%3E%3Cpath d='M8 9L34 13L19 40Z' fill='%23ff9ebb'/%3E%3Cpath d='M47 14L73 14L60 45Z' fill='%23ffd36e'/%3E%3Cpath d='M86 13L112 9L101 40Z' fill='%23b9a2f2'/%3E%3C/svg%3E") top center/120px 52px repeat-x,
+url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='200' height='80' fill='white'%3E%3Ccircle cx='20' cy='70' r='30'/%3E%3Ccircle cx='65' cy='62' r='38'/%3E%3Ccircle cx='115' cy='74' r='30'/%3E%3Ccircle cx='160' cy='60' r='36'/%3E%3Ccircle cx='200' cy='72' r='26'/%3E%3Ccircle cx='0' cy='72' r='26'/%3E%3C/svg%3E") bottom center/200px 80px repeat-x,
+url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='170' height='170' font-size='18'%3E%3Ctext x='18' y='50' fill='white' font-size='26'%3E%E2%9C%A6%3C/text%3E%3Ctext x='120' y='95' fill='%23ffffff'%3E%E2%9C%A7%3C/text%3E%3Ctext x='60' y='140' fill='%23f59ab8'%3E%E2%99%A1%3C/text%3E%3C/svg%3E"),
+radial-gradient(circle at 12% 28%,#ffb7d5aa 0 40px,transparent 90px),
+radial-gradient(circle at 90% 45%,#c9b6ffaa 0 50px,transparent 110px),
+radial-gradient(circle at 20% 75%,#ffe0a8aa 0 40px,transparent 100px),
+linear-gradient(170deg,#ffe4ef,#f1e6ff 55%,#ffeadf)}
+/* ===== Surat lucu ===== */
+#surat{
+  font-family:'Gaegu',cursive;
+  font-size:19px;
+  line-height:28px;
+  color:#7a3b5c;
+  text-align:left;
+  white-space:pre-line;
+  width:100%;
+  max-height:50vh;
+  overflow-y:auto;
+  padding:14px 18px;
+  border:3px dashed #ff9ebb;
+  border-radius:20px;
+  background:repeating-linear-gradient(transparent 0 27px,#f8cddc 27px 28px) local,#fffdf8;
+}
+#surat::before{content:"🎀";display:block;text-align:center;font-size:30px;line-height:56px}
+#surat::after{content:"💐 🤍 🌷";display:block;text-align:center;font-size:26px;line-height:56px}
+section h1{font-family:'Gaegu',cursive;font-size:34px}
+/* Rapikan tulisan dengan garis */
+#surat{padding:0 18px;line-height:28px;background-position:0 0}
